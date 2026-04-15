@@ -23,7 +23,6 @@ Currently, we feel as though no other SkyTemple patches should be included in MM
 - `$SCENARIO_SUB2` is used by [`Custom Dialogue Box Formats`](https://github.com/Adex-8x/mmr-patches/wiki/MMR-Features#custom-dialogue-box-formats).
 - `$SCENARIO_SUB3` is used by [`Custom Dialogue Box Formats`](https://github.com/Adex-8x/mmr-patches/wiki/MMR-Features#custom-dialogue-box-formats).
 - `$SCENARIO_TALK_BIT_FLAG` may *only* be used in scripts and not in any ASM/C code.
-- `$VERSION` is used by [`Custom Dialogue Box Formats`](https://github.com/Adex-8x/mmr-patches/wiki/MMR-Features#custom-dialogue-box-formats).
 
 Any variable not currently listed is fair game to use in scripts or custom code! While scripting, however, it is strongly encouraged that you initialize your used variables at the start of your scene, to prevent any conflicts when scenes are all played sequentially.
 
